@@ -1,0 +1,64 @@
+*{
+    padding: 0%;
+    margin: 0px;
+    box-sizing: 0px;
+}
+
+#logo{
+    height: 80px;
+}
+
+.SignUp{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+}
+
+.welcome{
+    font-weight: bold;
+    font-size: 56px;
+}
+
+.continue{
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.continue-btn{
+    width: 90%;
+    font-size: 25px;
+    font-weight: bold;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background-color: white;
+    border: 2px solid #767676;
+    border-radius: 5px;    
+}
+.greeting{
+    text-align: center;
+}
+
+.logos{
+    height: 30px;
+    margin-right: 20px;
+}
+
+.continue-btn:hover{
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+    background-color: aliceblue;
+    cursor: pointer;
+}
+
+.continue-btn :active{
+    transform: scale(0.98);
+}
+
