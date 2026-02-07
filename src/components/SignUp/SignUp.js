@@ -1,11 +1,18 @@
+import { useEffect } from "react";
 import logo from "../../assets/logo.svg";
 import google from "../../assets/google.svg";
 import facebook from "../../assets/Facebook.svg";
-import instagram from "../../assets/Instagram.svg";
 import "./Signup.css";
+import {app} from "../../Firebase"
+import github from "../../assets/github.svg";
+import { getAuth, signInWithPopup, GoogleAuthProvider } from "firebase/auth";
+import {  FacebookAuthProvider, GithubAuthProvider  } from "firebase/auth";
 
+
+const auth = getAuth(app);
 
 function SignUP() {
+
   return (
     <div className="SignUp">
       <div className="greeting">
@@ -25,9 +32,9 @@ function SignUP() {
           onClick={continueWithFacebook}
         />
         <ContinueBtn
-          logo={instagram}
-          platform="Instagram"
-          onClick={continueWithInstagram}
+          logo={github}
+          platform="Github"
+          onClick={continueWithGithub}
         />
       </div>
     </div>
@@ -35,15 +42,99 @@ function SignUP() {
 }
 
 function continueWithGoogle() {
-  alert("Continue with Google");
+
+     const provider = new GoogleAuthProvider();
+
+  signInWithPopup(auth, provider)
+    .then((result) => {
+      // This gives you a Google Access Token. You can use it to access the Google API.
+      const credential = GoogleAuthProvider.credentialFromResult(result);
+      const token = credential.accessToken;
+      // The signed-in user info.
+      const user = result.user;
+      // IdP data available using getAdditionalUserInfo(result)
+      // ...
+    })
+    .catch((error) => {
+      // Handle Errors here.
+      const errorCode = error.code;
+      const errorMessage = error.message;
+      // The email of the user's account used.
+      const email = error.customData.email;
+      // The AuthCredential type that was used.
+      const credential = GoogleAuthProvider.credentialFromError(error);
+      alert(errorMessage);
+      // ...
+    });
+
+
+
+
+
+
 }
 
 function continueWithFacebook() {
-  alert("Continue with Facebook");
+
+  const provider = new FacebookAuthProvider();
+  provider.setCustomParameters({
+  'display': 'popup'
+});
+
+  signInWithPopup(auth, provider)
+    .then((result) => {
+      // The signed-in user info.
+      const user = result.user;
+
+      // This gives you a Facebook Access Token. You can use it to access the Facebook API.
+      const credential = FacebookAuthProvider.credentialFromResult(result);
+      const accessToken = credential.accessToken;
+
+      // IdP data available using getAdditionalUserInfo(result)
+      // ...
+    })
+    .catch((error) => {
+      // Handle Errors here.
+      const errorCode = error.code;
+      const errorMessage = error.message;
+      // The email of the user's account used.
+      const email = error.customData.email;
+      // The AuthCredential type that was used.
+      const credential = FacebookAuthProvider.credentialFromError(error);
+      alert(errorMessage);
+
+      // ...
+    });
 }
 
-function continueWithInstagram() {
-  alert("Continue with Instagram");
+function continueWithGithub() {
+
+  const provider = new GithubAuthProvider();
+
+  signInWithPopup(auth, provider)
+  .then((result) => {
+    // This gives you a GitHub Access Token. You can use it to access the GitHub API.
+    const credential = GithubAuthProvider.credentialFromResult(result);
+    const token = credential.accessToken;
+
+    // The signed-in user info.
+    const user = result.user;
+    // IdP data available using getAdditionalUserInfo(result)
+    // ...
+  }).catch((error) => {
+    // Handle Errors here.
+    const errorCode = error.code;
+    const errorMessage = error.message;
+    // The email of the user's account used.
+    const email = error.customData.email;
+    // The AuthCredential type that was used.
+    const credential = GithubAuthProvider.credentialFromError(error);
+    alert(errorMessage);
+    // ...
+  });
+
+  
+
 }
 
 function ContinueBtn(props) {
