@@ -1,0 +1,199 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.dashboard{
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.vehicles{
+    display: flex;
+    flex-direction: column;
+    background-color: #343434;
+    border-right: 3px solid white;
+    height: 100vh;
+    width: 30%;
+    padding: 20px 20px 0px 20px;
+}
+
+.map{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 100vh;
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.map div{
+    position: relative;
+    bottom: 100px;
+    right: 50px;
+}
+
+.headForVehicles{
+    color: white;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.searchArea{
+    
+    border: none;
+    width: 100%;
+    outline: none;
+    font-size: 15px;
+
+}
+
+.searchBar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-radius: 50px;
+    background-color: white;
+    width: 90%;
+    gap: 5px;
+    margin: 10px 0px 10px 0px;
+}
+
+.SearchIcon{
+    width: 20px;
+    
+}
+
+.AddIcon{
+    background-color: #343434;
+    border:none;
+    /* margin: 0px 15px 0px 15px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.AddIcon img{
+    width: 25px;
+    border-radius: 5px;
+}
+
+.AddIcon img:active{
+    
+    transform: scale(0.9);
+}
+
+.AddIcon img:hover{
+    background-color: gray;
+}
+
+.headForVehicles div{
+    display: flex;
+    justify-content:space-between;
+    
+}
+
+.VehicleListView{
+    height: 80%;
+    overflow: auto;
+    /* overflow-x: auto; */
+    overflow-x: hidden;
+    width: 100%;
+}
+
+.logo{
+    width: 80px;
+}
+
+.locate_text{
+    color: gray;
+}
+
+.vehicleCard{
+    /* background-color: white; */
+    display: flex;
+    padding: 10px;
+    border-radius: 20px;
+    gap: 20px;
+    align-items: center;
+    cursor:default;
+}
+
+.vehicleCard:hover{
+   background-color: gray;
+}
+.vehicleCard::selection{
+    background-color: rgb(98, 98, 98);
+}
+.vehicleCard:active{
+    background-color: white;
+}
+.vehicleCard:active .cardDetail{
+    color: #000;
+}
+
+.vehicleCard div img{
+    width: 60px;
+}
+
+.cardDetail{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding-bottom: 5px;
+    color: white;
+}
+
+.cardDetail p{
+    font-size: 14px;
+}
+
+::-webkit-scrollbar{
+    width: 3px;
+   
+}
+
+::-webkit-scrollbar-track{
+    background-color: gray;
+    border-radius: 30px;
+}
+
+::-webkit-scrollbar-thumb{
+    background-color: gray;
+    border-radius: 30px;
+    outline: 1px solid rgb(255, 255, 255);
+}
+
+.signOut{
+    height: 25px;
+    border-radius: 2px;
+}
+
+.signOut:hover{
+    background-color: gray;
+}
+
+.signOut:active{
+    transform: scale(0.9);
+}
+
+.signout{
+    border: none;
+    background-color: #343434;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn_area{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    
+}

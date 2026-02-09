@@ -1,0 +1,124 @@
+{
+    "Vehicles":[
+         {
+            "id":1,
+            "name":"BMW",
+            "driver":"John Doe",
+            "status":"Active"
+        },
+        {
+            "id":2,
+            "name":"Audi",
+            "driver":"Jane Smith",
+            "status":"Inactive"
+        },
+        {
+            "id":3,
+            "name":"Mercedes",
+            "driver":"Mike Johnson",
+            "status":"Active"
+        },
+        {
+            "id":4,
+            "name":"Tesla",
+            "driver":"Emily Davis",
+            "status":"Active"
+        },
+        {
+            "id":5,
+            "name":"Ford",
+            "driver":"David Wilson",
+            "status":"Inactive"
+        },
+        {
+            "id":6,
+            "name":"Chevrolet",
+            "driver":"Sarah Brown",
+            "status":"Active"
+        },
+        {
+            "id":7,
+            "name":"Honda",
+            "driver":"Chris Lee",
+            "status":"Inactive"
+        },
+        {
+            "id":8,
+            "name":"Toyota",
+            "driver":"Anna Taylor",
+            "status":"Active"
+        },
+        {
+            "id":9,
+            "name":"Nissan",
+            "driver":"James Anderson",
+            "status":"Inactive"
+        },
+        {
+            "id":10,
+            "name":"Volkswagen",
+            "driver":"Laura Martinez",
+            "status":"Active"
+        },
+        {
+            "id":11,
+            "name":"Hyundai",
+            "driver":"Kevin Thomas",
+            "status":"Active"
+        },
+        {
+            "id":12,
+            "name":"Kia",
+            "driver":"Olivia Garcia",
+            "status":"Inactive"
+        },
+        {
+            "id":13,
+            "name":"Subaru",
+            "driver":"Daniel Rodriguez",
+            "status":"Active"
+        },
+        {
+            "id":14,
+            "name":"Mazda",
+            "driver":"Sophia Hernandez",
+            "status":"Inactive"
+        },
+        {
+            "id":15,
+            "name":"Dodge",
+            "driver":"Matthew Wilson",
+            "status":"Active"
+        },
+        {
+            "id":16,
+            "name":"Jeep",
+            "driver":"Isabella Moore",
+            "status":"Active"
+        },
+        {
+            "id":17,
+            "name":"GMC",
+            "driver":"Ethan Jackson",
+            "status":"Inactive"
+        },
+        {
+            "id":18,
+            "name":"Cadillac",
+            "driver":"Mia Martin",
+            "status":"Active"
+        },
+        {
+            "id":19,
+            "name":"Acura",
+            "driver":"Alexander Lee",
+            "status":"Inactive"
+        },
+        {
+            "id":20,
+            "name":"Infiniti",
+            "driver":"Charlotte Perez",
+            "status":"Active"
+        }
+    ]
+}

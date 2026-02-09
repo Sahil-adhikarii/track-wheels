@@ -7,7 +7,7 @@ const auth = getAuth(app);
 
  export function LogIn(){
 
-     const [email,setEmail] = useState("");
+    const [email,setEmail] = useState("");
     const [password,setPassword] = useState("");
 
     return(

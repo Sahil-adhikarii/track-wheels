@@ -63,7 +63,7 @@ function continueWithGoogle() {
       const email = error.customData.email;
       // The AuthCredential type that was used.
       const credential = GoogleAuthProvider.credentialFromError(error);
-      alert(errorMessage);
+      console.log(errorMessage);
       // ...
     });
 
@@ -101,7 +101,7 @@ function continueWithFacebook() {
       const email = error.customData.email;
       // The AuthCredential type that was used.
       const credential = FacebookAuthProvider.credentialFromError(error);
-      alert(errorMessage);
+      console.log(errorMessage);
 
       // ...
     });
@@ -129,7 +129,7 @@ function continueWithGithub() {
     const email = error.customData.email;
     // The AuthCredential type that was used.
     const credential = GithubAuthProvider.credentialFromError(error);
-    alert(errorMessage);
+    console.log(errorMessage);
     // ...
   });
 
