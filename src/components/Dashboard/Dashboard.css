@@ -1,6 +1,7 @@
 *{
     margin: 0px;
     padding: 0px;
+    box-sizing: border-box;
 }
 
 .dashboard{
@@ -29,11 +30,62 @@
     justify-content: center;
     align-items: center;
 }
+.Map{
+    width: 100%;
+     display: flex;
+    flex-direction: column;
+    
+}
+
+.mapHeader{
+    width: 100%;
+    height: 9%;
+    background-color: #343434;
+    display: flex;
+    color: white;
+    padding: 0px 35px 0px 15px;
+    justify-content:space-between;
+    align-items: center;
+
+    
+}
 
 .map div{
     position: relative;
     bottom: 100px;
     right: 50px;
+}
+
+.headerImg{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin: 5px;
+}
+
+.basicInfo{
+    display: flex;
+    /* color: white; */
+    align-items: center;
+}
+
+.otherDetails{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    
+}
+
+.moreIcon{
+    height: 23px;
+}
+
+.moreIcon:active{
+    transform: scale(0.8);
+}
+
+.basicInfo p{
+    font-size: 13px;
 }
 
 .headForVehicles{
@@ -58,7 +110,7 @@
     padding: 10px;
     border-radius: 50px;
     background-color: white;
-    width: 90%;
+    width: 100%;
     gap: 5px;
     margin: 10px 0px 10px 0px;
 }
@@ -121,6 +173,22 @@
     gap: 20px;
     align-items: center;
     cursor:default;
+    margin: 5px;
+}
+
+.ActiveVehicle{
+    
+    display: flex;
+    padding: 10px;
+    border-radius: 20px;
+    gap: 20px;
+    align-items: center;
+    cursor:default;
+    background-color: white;
+    .cardDetail{
+        color: #000;
+    }
+
 }
 
 .vehicleCard:hover{
@@ -136,8 +204,14 @@
     color: #000;
 }
 
-.vehicleCard div img{
+/* .vehicleCard div img , .ActiveVehicle div img{
     width: 60px;
+} */
+
+.vehicleImg{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
 }
 
 .cardDetail{
@@ -196,4 +270,95 @@
     align-items: center;
     gap: 10px;
     
+}
+
+.addVehicle{
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    z-index: 10000;
+    color: white;
+    background-color: #343434;
+    top: 50px;
+    width: 400px;
+    padding: 10px;
+    border-radius: 25px;
+    border: 2px solid gray;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.5);
+    visibility:hidden;
+
+     
+}
+
+.addVehicle .header{
+    display: flex;
+    justify-content:space-between;
+}
+
+.inputs{
+    display: flex;
+    flex-direction: column;
+    align-items:center ;
+    margin: 10px;
+    width: auto;
+}
+#message{
+    font-size: 11px;
+    color: red;
+}
+
+.inputs input{
+    width: 80%;
+    padding: 5px 10px 5px 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: none;
+    /* outline-color: rgb(0, 173, 0); */
+}
+
+.inputs div{
+    width: 80%;
+   display: flex;
+   flex-direction: column;
+}
+
+.inputs button{
+   margin-top: 20px;
+   padding: 5px;
+   width: 70%;
+   border-radius: 5px;
+   border: none;
+   background-color: green;
+   color: white;
+   font-weight: bold;
+
+}
+
+.inputs button:hover{
+    background-color: rgb(1, 154, 1);
+}
+
+.inputs button:active{
+    transform: scale(0.95);
+}
+
+#closeAddvehicleCard{
+    background-color: #343434;
+    border: none;
+    color:white;
+    margin-right: 5px;
+    width: 25px;
+    height: 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 5px;
+}
+
+#closeAddvehicleCard:hover{
+    background-color: red;
+}
+
+#closeAddvehicleCard:active{
+    transform: scale(0.9);
 }

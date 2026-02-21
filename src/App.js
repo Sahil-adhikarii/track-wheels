@@ -1,43 +1,37 @@
-// import logo from './logo.svg';
-// import 'bootstrap/dist/css/bootstrap.css';
-
-// import {getDatabase} from "firebase/database"
-// import {app} from "./Firebase"
-import {  getAuth ,onAuthStateChanged } from 'firebase/auth';
 import './App.css';
-import SignUP from './components/SignUp/SignUp';
-import { Dashboard } from './components/Dashboard/Dashboard';
-import { useEffect,useState } from 'react';
 
-const auth = getAuth();
+import MainApp from './components/MainApp';
+import { useState,useEffect } from 'react';
+import SmallScreen from './components/SmallScreen.js';
 
 function App() {
-  const [user,setUser] = useState(null);
 
-  useEffect(()=>{
-    onAuthStateChanged(auth,(user)=>{
-      if(user){
-        setUser(user);
-      }else{
-        setUser(null);
-      }
-    })
-  },[]);
+   const [isSmallScreen, setIsSmallScreen] = useState(
+    window.innerWidth <= 750
+  );
 
-  if(user == null){
+    useEffect(() => {
+    const handleResize = () => {
+      setIsSmallScreen(window.innerWidth <= 750);
+    };
+
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
+
+  if(isSmallScreen){
     return(
-      <div className="App">
-      <SignUP></SignUP>
+      <div>
+        <SmallScreen/>
       </div>
+      
     )
   }
 
-  return (
-    <div className="App">
-      <Dashboard user={user}></Dashboard>      
-      </div>
-    
-  );
+  return(
+    <MainApp/>
+  )
 }
 
 export default App;

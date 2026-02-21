@@ -1,0 +1,47 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.SmallScreen{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.Message_Container{
+    gap: 10px;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 10px;
+    border-radius: 5px;
+    background-color: rgba(255,0,0,0.7);
+    box-shadow: 0px 0px 20px rgba(255,0,0,0.7);
+    outline: 2px solid rgb(225, 1, 1);
+    max-width: 250px;
+}
+
+@media screen and (orientation: landscape) {
+    .Message_Container{
+        max-width: 500px;
+    }
+}
+
+.mainMessage{
+    list-style-position: inside;
+}
+
+.header{
+    text-align: center;
+}
+
+.header p{
+    font-size: 13px;
+}

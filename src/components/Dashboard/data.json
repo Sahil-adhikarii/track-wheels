@@ -1,124 +1,164 @@
 {
-    "Vehicles":[
-         {
-            "id":1,
-            "name":"BMW",
-            "driver":"John Doe",
-            "status":"Active"
-        },
-        {
-            "id":2,
-            "name":"Audi",
-            "driver":"Jane Smith",
-            "status":"Inactive"
-        },
-        {
-            "id":3,
-            "name":"Mercedes",
-            "driver":"Mike Johnson",
-            "status":"Active"
-        },
-        {
-            "id":4,
-            "name":"Tesla",
-            "driver":"Emily Davis",
-            "status":"Active"
-        },
-        {
-            "id":5,
-            "name":"Ford",
-            "driver":"David Wilson",
-            "status":"Inactive"
-        },
-        {
-            "id":6,
-            "name":"Chevrolet",
-            "driver":"Sarah Brown",
-            "status":"Active"
-        },
-        {
-            "id":7,
-            "name":"Honda",
-            "driver":"Chris Lee",
-            "status":"Inactive"
-        },
-        {
-            "id":8,
-            "name":"Toyota",
-            "driver":"Anna Taylor",
-            "status":"Active"
-        },
-        {
-            "id":9,
-            "name":"Nissan",
-            "driver":"James Anderson",
-            "status":"Inactive"
-        },
-        {
-            "id":10,
-            "name":"Volkswagen",
-            "driver":"Laura Martinez",
-            "status":"Active"
-        },
-        {
-            "id":11,
-            "name":"Hyundai",
-            "driver":"Kevin Thomas",
-            "status":"Active"
-        },
-        {
-            "id":12,
-            "name":"Kia",
-            "driver":"Olivia Garcia",
-            "status":"Inactive"
-        },
-        {
-            "id":13,
-            "name":"Subaru",
-            "driver":"Daniel Rodriguez",
-            "status":"Active"
-        },
-        {
-            "id":14,
-            "name":"Mazda",
-            "driver":"Sophia Hernandez",
-            "status":"Inactive"
-        },
-        {
-            "id":15,
-            "name":"Dodge",
-            "driver":"Matthew Wilson",
-            "status":"Active"
-        },
-        {
-            "id":16,
-            "name":"Jeep",
-            "driver":"Isabella Moore",
-            "status":"Active"
-        },
-        {
-            "id":17,
-            "name":"GMC",
-            "driver":"Ethan Jackson",
-            "status":"Inactive"
-        },
-        {
-            "id":18,
-            "name":"Cadillac",
-            "driver":"Mia Martin",
-            "status":"Active"
-        },
-        {
-            "id":19,
-            "name":"Acura",
-            "driver":"Alexander Lee",
-            "status":"Inactive"
-        },
-        {
-            "id":20,
-            "name":"Infiniti",
-            "driver":"Charlotte Perez",
-            "status":"Active"
-        }
-    ]
+  "Vehicles": [
+    {
+      "id": 1,
+      "name": "Audi",
+      "driver": "Jane Smith",
+      "vehicleNumber": "XYZ789",
+      "driverNumber": "980000000",
+      "location": [27.581122, 83.521345]
+    },
+    {
+      "id": 2,
+      "name": "BMW",
+      "driver": "John Doe",
+      "vehicleNumber": "ABC123",
+      "driverNumber": "970000000",
+      "location": [27.580229, 83.520771]
+    },
+    {
+      "id": 3,
+      "name": "Mercedes",
+      "driver": "Alice Johnson",
+      "vehicleNumber": "DEF456",
+      "driverNumber": "960000000",
+      "location": [27.579874, 83.519998]
+    },
+    {
+      "id": 4,
+      "name": "Tesla",
+      "driver": "Bob Brown",
+      "vehicleNumber": "GHI789",
+      "driverNumber": "950000000",
+      "location": [27.582345, 83.522210]
+    },
+    {
+      "id": 5,
+      "name": "Toyota",
+      "driver": "Charlie Davis",
+      "vehicleNumber": "JKL012",
+      "driverNumber": "940000000",
+      "location": [27.578990, 83.518765]
+    },
+    {
+      "id": 6,
+      "name": "Honda",
+      "driver": "Eve Wilson",
+      "vehicleNumber": "MNO345",
+      "driverNumber": "930000000",
+      "location": [27.583112, 83.523456]
+    },
+    {
+      "id": 7,
+      "name": "Ford",
+      "driver": "Frank Miller",
+      "vehicleNumber": "PQR678",
+      "driverNumber": "920000000",
+      "location": [27.577845, 83.517654]
+    },
+    {
+      "id": 8,
+      "name": "Chevrolet",
+      "driver": "Grace Lee",
+      "vehicleNumber": "STU901",
+      "driverNumber": "910000000",
+      "location": [27.584001, 83.524112]
+    },
+    {
+      "id": 9,
+      "name": "Nissan",
+      "driver": "Hank Green",
+      "vehicleNumber": "VWX234",
+      "driverNumber": "900000000",
+      "location": [27.576901, 83.516789]
+    },
+    {
+      "id": 10,
+      "name": "Hyundai",
+      "driver": "Ivy White",
+      "vehicleNumber": "YZA567",
+      "driverNumber": "890000000",
+      "location": [51.567810, -0.211473]
+    },
+    {
+      "id": 11,
+      "name": "Kia",
+      "driver": "Jack Black",
+      "vehicleNumber": "BCD890",
+      "driverNumber": "880000000",
+      "location": [27.579456, 83.520234]
+    },
+    {
+      "id": 12,
+      "name": "Volkswagen",
+      "driver": "Karen Green",
+      "vehicleNumber": "EFG123",
+      "driverNumber": "870000000",
+      "location": [27.581998, 83.521789]
+    },
+    {
+      "id": 13,
+      "name": "Subaru",
+      "driver": "Leo Brown",
+      "vehicleNumber": "HIJ456",
+      "driverNumber": "860000000",
+      "location": [27.578321, 83.519456]
+    },
+    {
+      "id": 14,
+      "name": "Mazda",
+      "driver": "Mia Davis",
+      "vehicleNumber": "KLM789",
+      "driverNumber": "850000000",
+      "location": [27.582765, 83.522987]
+    },
+    {
+      "id": 15,
+      "name": "Lexus",
+      "driver": "Nina Wilson",
+      "vehicleNumber": "NOP012",
+      "driverNumber": "840000000",
+      "location": [27.577234, 83.518432]
+    },
+    {
+      "id": 16,
+      "name": "Acura",
+      "driver": "Oscar Lee",
+      "vehicleNumber": "QRS345",
+      "driverNumber": "830000000",
+      "location": [27.584876, 83.524543]
+    },
+    {
+      "id": 17,
+      "name": "Infiniti",
+      "driver": "Paul Miller",
+      "vehicleNumber": "TUV678",
+      "driverNumber": "820000000",
+      "location": [27.576543, 83.517321]
+    },
+    {
+      "id": 18,
+      "name": "Cadillac",
+      "driver": "Quinn Green",
+      "vehicleNumber": "WXY901",
+      "driverNumber": "810000000",
+      "location": [27.583654, 83.523210]
+    },
+    {
+      "id": 19,
+      "name": "Jaguar",
+      "driver": "Rachel White",
+      "vehicleNumber": "ZAB234",
+      "driverNumber": "800000000",
+      "location": [27.579998, 83.520998]
+    },
+    {
+      "id": 20,
+      "name": "Land Rover",
+      "driver": "Sam Brown",
+      "vehicleNumber": "CDE567",
+      "driverNumber": "790000000",
+      "location": [27.582111, 83.522654]
+    }
+  ]
 }
