@@ -1,70 +1,75 @@
-# Getting Started with Create React App
+# TrackWheels
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+TrackWheels is a real-time tracking solution designed to monitor and display the live location of college transportation vehicles such as buses, vans, and vinger vehicles. This system improves transportation transparency and helps students and staff easily track vehicle movements using a web application.
 
-## Available Scripts
+# Project Overview
 
-In the project directory, you can run:
+The system uses a GPS tracking device installed in each vehicle to continuously capture location data. These GPS coordinates are sent to a Firebase real-time database, from which the web application fetches and displays the live vehicle location on the map.
 
-### `npm start`
+# Objectives
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Track college transport vehicles in real time
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Provide users with live vehicle location through a web application
 
-### `npm test`
+- Improve transportation management and reduce waiting time
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Ensure a scalable and cloud-based tracking solution
 
-### `npm run build`
+# System Architecture
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- GPS Tracker
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- Installed inside college vehicles
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- Captures real-time latitude and longitude
 
-### `npm run eject`
+- Firebase Database
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- Receives GPS coordinates from the tracker
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+- Stores and updates location data in real time
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+# Web Application
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- Fetches vehicle location from Firebase
 
-## Learn More
+- Displays live tracking on the map interface
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+# Working Flow
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- GPS tracker collects the vehicle’s current coordinates
 
-### Code Splitting
+- Coordinates are transmitted to Firebase
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+- Firebase updates the real-time database
 
-### Analyzing the Bundle Size
+- The web app retrieves the data
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- Users can view the live vehicle location
 
-### Making a Progressive Web App
+# Key Features
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+- Real-time vehicle tracking
 
-### Advanced Configuration
+- Cloud-based data storage using Firebase
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- User-friendly web application
 
-### Deployment
+- Supports multiple vehicle types
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+- Accurate GPS-based location updates
 
-### `npm run build` fails to minify
+# Technologies Used
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- GPS Module
+
+- Firebase Realtime Database
+
+- Web Application ( With React )
+
+- Google Maps API
+
+# Use Case
+
+This system is ideal for college, campuses to manage transportation services efficiently and provide students and staff members with real-time vehicle route information.
