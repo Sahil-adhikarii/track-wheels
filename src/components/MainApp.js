@@ -1,9 +1,3 @@
-// import logo from './logo.svg';
-// import 'bootstrap/dist/css/bootstrap.css';
-
-// import {getDatabase} from "firebase/database"
-// import {app} from "./Firebase"
-
 import {  getAuth ,onAuthStateChanged } from 'firebase/auth';
 import SignUP from './SignUp/SignUp';
 import { Dashboard } from './Dashboard/Dashboard';
