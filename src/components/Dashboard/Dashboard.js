@@ -4,35 +4,21 @@ import { getAuth, signOut } from "firebase/auth";
 import SearchIcon from "../../assets/searchIcon.svg";
 import AddIcon from "../../assets/addIcon.svg";
 import logo from "../../assets/logo.svg";
-// import bus from "../../assets/bus.svg";
-// import VehicleData from "./data.json";
 import { searchContext, selectContext,dataContext,locationContext, addVehicleContext,messageContext } from "../../context";
 import { searchAndAddVehicle, VehicleList } from "./addVehicle";
-// import setting from "../../assets/setting.svg"
 import SignOutImg from "../../assets/signOut.svg";
 import MyMap from "./map/map";
-// import vehicleImg from "../../assets/bus.svg";
 import moreIcon from "../../assets/more.svg";
 import closeIcon from "../../assets/close.svg";
-// import { firestore } from "../../Firestore";
-// import { getLocation } from "../../RealtimeDB";
-// import { query } from "firebase/firestore";
 
 const auth = getAuth();
 
 export const Dashboard = ({ user }) => {
   const [AddVehicleState,setAddVehicleState] = useState(false);
-  // console.log(user.uid);
-  // console.log(user);
   const [location,setLocation] = useState(null);
     const [SelectedVehicle, setSelectedVehicle] = useState(null);
     const [Message,setMessage] = useState("");
     const [data, setData] = useState([]);
-    
-
-  // useEffect(() => {
-  //   alert(`Welcome ${user.displayName}`);
-  // }, [user.displayName]); // runs only once
 
   return (
     
@@ -58,7 +44,6 @@ export const Dashboard = ({ user }) => {
 
 const Vehicles = () => {
   const [searchQuery, setSearchQuery] = useState("");
-  // const searchQuery = "b"
 
   return (
     <div className="vehicles">

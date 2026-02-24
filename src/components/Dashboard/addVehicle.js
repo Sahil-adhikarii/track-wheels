@@ -14,9 +14,7 @@ export const searchAndAddVehicle = async (VehicleID, vehicleName) => {
         const docSnap = await getDoc(vehicleDocRef);
         if (docSnap.exists()) {
             const vehicleID = docSnap.id;
-            // const vehicle = docSnap.data();
-            // console.log(docSnap.id);
-
+            
             const Doc = {
                 name: vehicleName,
                 ref:vehicleDocRef
